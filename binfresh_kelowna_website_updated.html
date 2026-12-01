@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="BinFresh Kelowna offers friendly, affordable residential garbage, recycling and green-bin cleaning in Kelowna, BC.">
+  <meta name="theme-color" content="#10251e">
+  <title>BinFresh Kelowna | Clean Bins. Fresh Homes.</title>
+  <style>
+    :root{--green:#b8f52b;--deep:#10251e;--blue:#0877c9;--ink:#14251f;--muted:#60716a;--paper:#f6faf5}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fff;line-height:1.6}
+    a{color:inherit} .wrap{width:min(1120px,92%);margin:auto}
+    header{background:var(--deep);color:white;position:sticky;top:0;z-index:5;border-bottom:1px solid #ffffff22}
+    .nav{display:flex;align-items:center;justify-content:space-between;padding:15px 0;gap:20px}
+    .brand{font-weight:900;font-size:1.35rem;letter-spacing:-.5px;text-decoration:none}.brand span{color:var(--green)}
+    nav{display:flex;gap:22px;align-items:center}nav a{text-decoration:none;font-weight:700;font-size:.93rem}
+    .btn{display:inline-block;background:var(--green);color:#132116;text-decoration:none;font-weight:900;padding:13px 20px;border-radius:999px;border:0;cursor:pointer}
+    .hero{background:radial-gradient(circle at 80% 20%,#0d73b7 0,#123b38 32%,#10251e 72%);color:white;padding:84px 0 78px;overflow:hidden}
+    .hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:38px;align-items:center}
+    .eyebrow{color:var(--green);font-weight:900;text-transform:uppercase;letter-spacing:2px;font-size:.8rem}
+    h1{font-size:clamp(2.7rem,6vw,5.2rem);line-height:.98;letter-spacing:-3px;margin:15px 0 20px}
+    h1 span{color:var(--green)} .hero p{font-size:1.15rem;color:#e0eee8;max-width:590px}
+    .hero-art{min-height:300px;display:grid;place-items:center;position:relative}
+    .bin{width:190px;height:245px;background:linear-gradient(100deg,#168b32,#5ce52a 55%,#16772d);border:8px solid #a8ff46;border-radius:25px 25px 34px 34px;position:relative;box-shadow:0 25px 70px #0008;transform:rotate(-5deg)}
+    .bin:before{content:"";position:absolute;left:-18px;right:-18px;top:-25px;height:32px;background:#a8ff46;border-radius:12px;box-shadow:0 7px 0 #176a2c}
+    .bin:after{content:"✦";position:absolute;right:-55px;top:45px;color:#8feaff;font-size:4rem;text-shadow:0 0 20px #4acaff}
+    .recycle{position:absolute;inset:65px 0;text-align:center;font-size:5rem;color:#fff}
+    .wheel{position:absolute;bottom:14px;left:-20px;width:39px;height:53px;border-radius:50%;background:#101b1a;border:6px solid #50615a}
+    .hero-note{position:absolute;bottom:0;right:0;background:#ffffff16;border:1px solid #ffffff35;padding:10px 15px;border-radius:14px;color:#e8f5ee;font-weight:700}
+    section{padding:70px 0}.section-head{text-align:center;max-width:700px;margin:0 auto 36px}.section-head h2{font-size:clamp(2rem,4vw,3rem);line-height:1.1;margin:8px 0 12px;letter-spacing:-1px}.section-head p{color:var(--muted)}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{padding:26px;border:1px solid #e2ebe4;border-radius:20px;background:#fff;box-shadow:0 8px 25px #183b2410}
+    .card .icon{font-size:2rem}.card h3{margin:10px 0 5px}.card p{margin:0;color:var(--muted)}
+    .pricing{background:var(--paper)}.price{font-size:2.6rem;font-weight:900;color:#1b7a37;line-height:1.2}.price small{font-size:.95rem;color:var(--muted);font-weight:600}
+    .featured{border:2px solid #79bd25;position:relative}.tag{display:inline-block;background:#e9f9c8;color:#365b10;border-radius:30px;padding:4px 10px;font-size:.75rem;font-weight:900}
+    .fine{font-size:.85rem;color:var(--muted);margin-top:20px}
+    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.step{border-left:4px solid var(--green);padding:8px 18px}.step b{font-size:1.1rem}
+    .cta{background:var(--deep);color:white;text-align:center;padding:60px 20px;border-radius:28px}.cta h2{font-size:clamp(2rem,4vw,3rem);margin:0 0 10px}.cta p{color:#d5e5dc}
+    .contact{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:start}.contact-box{background:var(--paper);padding:28px;border-radius:20px}
+    label{display:block;font-weight:700;margin:12px 0 5px}input,textarea,select{width:100%;padding:13px;border:1px solid #cbd9ce;border-radius:10px;font:inherit;background:white}
+    textarea{min-height:110px;resize:vertical}.notice{background:#fff7df;border-left:4px solid #e8b338;padding:13px 16px;border-radius:8px;color:#5c4a1a;font-size:.9rem}
+    footer{background:#0b1914;color:#c9d9d0;padding:28px 0;text-align:center;font-size:.9rem}footer strong{color:white}
+    @media(max-width:760px){nav{display:none}.hero-grid,.contact{grid-template-columns:1fr}.hero{padding:60px 0}.hero-art{min-height:270px}.cards,.steps{grid-template-columns:1fr}.hero-note{right:4%}section{padding:54px 0}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#home">♻ Bin<span>Fresh</span> Kelowna</a>
+    <nav><a href="#services">Services</a><a href="#pricing">Pricing</a><a href="#plans">Monthly plans</a><a href="#how">How it works</a><a href="#contact">Contact</a></nav>
+    <a class="btn" href="#contact">Get a quote</a>
+  </div>
+</header>
+<main>
+  <section class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">Local residential bin cleaning</div>
+        <h1>Clean Bins.<br><span>Fresh Homes.</span></h1>
+        <p>Give your garbage, recycling and green bins a fresh start with friendly, affordable residential cleaning in Kelowna, BC.</p>
+        <a class="btn" href="#contact">Request a quote</a>
+        <p style="font-size:.88rem;margin-top:16px">Friendly service • Clear pricing • Convenient bookings</p>
+      </div>
+      <div class="hero-art" aria-label="Illustration of a freshly cleaned green wheelie bin">
+        <div class="bin"><div class="recycle">♻</div><div class="wheel"></div></div>
+        <div class="hero-note">✨ Freshness starts at your curb</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">What we do</div><h2>A fresher clean for your bins</h2><p>Simple residential bin-cleaning options designed for busy households.</p></div>
+      <div class="cards">
+        <article class="card"><div class="icon">🗑️</div><h3>Garbage bins</h3><p>Cleaning service for household garbage bins.</p></article>
+        <article class="card"><div class="icon">♻️</div><h3>Recycling bins</h3><p>Help keep your household recycling containers fresher.</p></article>
+        <article class="card"><div class="icon">🌿</div><h3>Green bins</h3><p>Cleaning options for eligible household organics bins.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="pricing" id="pricing">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">Straightforward pricing</div><h2>Choose your fresh start</h2><p>Proposed introductory prices. Final prices and availability will be confirmed when you request a quote.</p></div>
+      <div class="cards">
+        <article class="card"><h3>Starter Fresh</h3><div class="price">$25</div><p>One visit for 1–2 bins.</p></article>
+        <article class="card featured"><span class="tag">POPULAR</span><h3>Family Fresh</h3><div class="price">$35</div><p>One visit for up to 3 bins.</p></article>
+        <article class="card"><h3>Full Fresh</h3><div class="price">$45</div><p>One visit for up to 4 bins.</p></article>
+      </div>
+      <p class="fine">Additional bin: proposed $7. Prices are subject to bin size, condition, service area and confirmed operating costs. Recurring plans can be quoted after launch.</p>
+    </div>
+  </section>
+
+
+  <section class="pricing" id="plans">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">Keep your bins fresh</div><h2>Recurring cleaning plans</h2><p>Choose a regular schedule for your household. Recurring prices below are charged per cleaning visit, not as a one-time annual fee.</p></div>
+      <div class="cards">
+        <article class="card"><span class="tag">MONTHLY</span><h3>Monthly Fresh</h3><div class="price">$30 <small>/ visit</small></div><p>Up to 3 bins, cleaned once every month.</p></article>
+        <article class="card featured"><span class="tag">BEST VALUE PER VISIT</span><h3>Bi-Weekly Fresh</h3><div class="price">$25 <small>/ visit</small></div><p>Up to 3 bins, cleaned every two weeks.</p></article>
+        <article class="card"><span class="tag">FLEXIBLE</span><h3>Every-Other-Month Fresh</h3><div class="price">$35 <small>/ visit</small></div><p>Up to 3 bins, cleaned once every two months.</p></article>
+      </div>
+      <p class="fine">Proposed introductory recurring rates in CAD. Prices are per visit and subject to confirmation of bin size, condition, service area and operating costs. Additional bins: proposed $7 each. Ask us about a plan for 4 or more bins. Customers can request a schedule; service dates are confirmed based on route availability.</p>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">Easy as 1–2–3</div><h2>How it works</h2><p>Booking is simple. We confirm the details before arranging a visit.</p></div>
+      <div class="steps">
+        <div class="step"><b>1. Request a quote</b><p>Tell us your neighbourhood and how many bins need cleaning.</p></div>
+        <div class="step"><b>2. Confirm your booking</b><p>We confirm the service, price, date and access arrangements.</p></div>
+        <div class="step"><b>3. Enjoy fresher bins</b><p>We complete the agreed service using an approved water and wastewater process.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap cta">
+      <div class="eyebrow">Proud to serve our community</div>
+      <h2>Kelowna, let's get fresh!</h2>
+      <p>Affordable, friendly residential bin cleaning.</p>
+      <a class="btn" href="#contact">Ask about availability</a>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">Get in touch</div><h2>Request a quote</h2><p>Send your details and we can follow up about service availability.</p></div>
+      <div class="contact">
+        <div>
+          <h3>BinFresh Kelowna</h3>
+          <p>Clean Bins. Fresh Homes.</p>
+          <p>📍 Kelowna, British Columbia</p>
+          <p>Residential garbage, recycling and green-bin cleaning.</p>
+          <div class="notice"><strong>Before launch:</strong> Add your real business phone number and email, confirm your licence and insurance, and ensure your wastewater collection and disposal process is approved. Do not advertise bookings until you are ready to provide the service.</div>
+        </div>
+        <div class="contact-box">
+          <form id="quoteForm">
+            <label for="name">Your name</label><input id="name" name="name" autocomplete="name" required placeholder="Name">
+            <label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required placeholder="you@example.com">
+            <label for="area">Kelowna neighbourhood</label><input id="area" name="area" placeholder="e.g. Rutland, Glenmore">
+            <label for="bins">Number of bins</label><select id="bins" name="bins"><option>1–2 bins</option><option>3 bins</option><option>4 bins</option><option>5 or more</option></select>
+            <label for="frequency">Preferred cleaning schedule</label>
+            <select id="frequency" name="frequency">
+              <option>One-time cleaning</option>
+              <option>Monthly plan</option>
+              <option>Bi-weekly plan (every two weeks)</option>
+              <option>Every-other-month plan</option>
+            </select>
+            <label for="message">Anything else?</label><textarea id="message" name="message" placeholder="Tell us what you need cleaned"></textarea>
+            <button class="btn" type="submit" style="width:100%;margin-top:16px">Prepare quote request</button>
+            <p class="fine">This demo form opens an email draft. Replace the placeholder email address in the website code with your real business email before publishing.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap"><strong>BinFresh Kelowna</strong> · Clean Bins. Fresh Homes.<br>Kelowna, BC · © <span id="year"></span> BinFresh Kelowna</div></footer>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  document.getElementById('quoteForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    const f = new FormData(this);
+    const subject = encodeURIComponent('BinFresh Kelowna quote request');
+    const body = encodeURIComponent(
+      'Name: '+f.get('name')+'\\nEmail: '+f.get('email')+'\\nNeighbourhood: '+f.get('area')+
+      '\\nBins: '+f.get('bins')+'\\nPreferred schedule: '+f.get('frequency')+'\\nMessage: '+f.get('message')
+    );
+    window.location.href = 'mailto:REPLACE-WITH-YOUR-EMAIL@example.com?subject='+subject+'&body='+body;
+  });
+</script>
+</body>
+</html>
